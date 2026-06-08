@@ -12,7 +12,7 @@
     "schoolPeriod": "2024.09 - 2027.06",
     "jobTarget": "Java开发 / AI应用开发",
     "motto": "用代码创造价值，以技术探索未来",
-    "photoUrl": "/photo.jpg"
+    "photoUrl": "./photo.jpg"
   },
   "courses": [
     "Java面向对象编程", "数据结构与算法", "MySQL数据库",
