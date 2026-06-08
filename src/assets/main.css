@@ -1,0 +1,175 @@
+/* ============================================
+   全局样式 - 毕业生简历
+   ============================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #e8ecf1;
+  transition: background 0.3s;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ====== 暗色主题（Pinia 主题切换） ====== */
+.dark-theme body,
+html.dark-theme body {
+  background: #1a1d23;
+}
+
+.dark-theme .resume-header {
+  background: #242830 !important;
+  border-color: #2d3139 !important;
+}
+
+.dark-theme .resume-header .header-title {
+  color: #e0e4e8 !important;
+}
+
+.dark-theme .header-btn {
+  background: #2d3139 !important;
+  border-color: #3a3f4a !important;
+  color: #c0c4cc !important;
+}
+
+.dark-theme .sheet {
+  background: #242830 !important;
+  box-shadow: 0 6px 28px rgba(0, 0, 0, 0.4) !important;
+}
+
+.dark-theme .body .sec-title,
+.dark-theme .skill-section .sec-title,
+.dark-theme .experience-section .sec-title {
+  color: #c9a84c !important;
+  border-bottom-color: #c9a84c !important;
+}
+
+.dark-theme .body .sec-title::after,
+.dark-theme .skill-section .sec-title::after,
+.dark-theme .experience-section .sec-title::after {
+  background: #e0c86a !important;
+}
+
+.dark-theme .body .honor-name {
+  color: #e0e4e8 !important;
+}
+
+.dark-theme .body .honor-desc {
+  color: #8899aa !important;
+}
+
+.dark-theme .body .eval-text,
+.dark-theme .body .sec-list,
+.dark-theme .exp-details ul,
+.dark-theme .skill-name {
+  color: #c0c4cc !important;
+}
+
+.dark-theme .exp-card-header:hover {
+  background: #2d3139 !important;
+}
+
+.dark-theme .exp-card {
+  border-color: #3a3f4a !important;
+}
+
+.dark-theme .exp-tech,
+.dark-theme .skill-level,
+.dark-theme .tag-row span {
+  background: #2d3139 !important;
+  color: #c0c4cc !important;
+}
+
+.dark-theme .honor-row {
+  border-bottom-color: #2d3139 !important;
+}
+
+.dark-theme .sec-sub,
+.dark-theme .sec-label,
+.dark-theme .exp-meta,
+.dark-theme .exp-period {
+  color: #8899aa !important;
+}
+
+/* 打印样式 */
+@media print {
+  .edit-btn,
+  .edit-panel,
+  .resume-header {
+    display: none !important;
+  }
+  body {
+    background: none !important;
+  }
+  .resume-body {
+    padding: 0 !important;
+  }
+  .sheet {
+    width: 210mm;
+    height: 297mm;
+    max-height: none;
+    box-shadow: none !important;
+    transform: none !important;
+    font-size: 12px;
+  }
+  .panel {
+    background: #1a2d4a !important;
+  }
+  @page {
+    size: A4;
+    margin: 0;
+  }
+}
+
+/* 小屏适配 */
+@media screen and (max-width: 840px) {
+  .resume-body {
+    padding: 0;
+  }
+  .sheet {
+    max-height: none;
+    flex-direction: column;
+  }
+  .panel {
+    width: 100%;
+    padding: 20px 16px;
+  }
+  .panel-accent {
+    margin: 0 -16px 16px;
+  }
+  .body {
+    padding: 20px 16px;
+  }
+  .sec {
+    flex: none;
+  }
+  .edit-panel {
+    width: 100%;
+    right: -100%;
+  }
+  .resume-header {
+    padding: 10px 16px;
+  }
+  .header-title {
+    font-size: 15px;
+  }
+}
